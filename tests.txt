@@ -1,0 +1,13 @@
+test_bayes (test_model.Tests.test_bayes) ... ok
+test_case (test_model.Tests.test_case) ... ok
+test_duplicate (test_model.Tests.test_duplicate) ... ok
+test_invalid_prior (test_model.Tests.test_invalid_prior) ... ok
+test_invalid_ratio (test_model.Tests.test_invalid_ratio) ... ok
+test_invalid_weights (test_model.Tests.test_invalid_weights) ... ok
+test_rank (test_model.Tests.test_rank) ... ok
+test_sensitivity (test_model.Tests.test_sensitivity) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

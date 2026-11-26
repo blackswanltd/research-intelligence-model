@@ -1,0 +1,43 @@
+{
+  "hypothesis": "A pilot inventory automation system will meet its defined accuracy target.",
+  "posterior_assumption_based": 0.5000000000000001,
+  "evidence_audit": [
+    {
+      "id": "E1",
+      "status": "included",
+      "posterior": 0.6666666666666666
+    },
+    {
+      "id": "E2",
+      "status": "excluded: shared source group"
+    },
+    {
+      "id": "E3",
+      "status": "included",
+      "posterior": 0.5000000000000001
+    }
+  ],
+  "ranking": [
+    {
+      "option": "Phased pilot",
+      "score": 85.5
+    },
+    {
+      "option": "Full rollout",
+      "score": 69.75
+    },
+    {
+      "option": "Manual process",
+      "score": 68.5
+    }
+  ],
+  "sensitivity": {
+    "scenarios": 81,
+    "unique_wins": {
+      "Phased pilot": 81,
+      "Full rollout": 0,
+      "Manual process": 0
+    },
+    "ties": 0
+  }
+}

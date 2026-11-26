@@ -1,0 +1,15 @@
+{
+  "hypothesis": "A pilot inventory automation system will meet its defined accuracy target.",
+  "prior": 0.4,
+  "evidence": [
+    {"id":"E1","source":"Fictional pilot test","independence_group":"pilot","likelihood_ratio":3.0,"note":"Illustrative positive result; ratio assumed"},
+    {"id":"E2","source":"Fictional summary of same pilot","independence_group":"pilot","likelihood_ratio":3.0,"note":"Duplicate evidence group; excluded"},
+    {"id":"E3","source":"Fictional independent review","independence_group":"review","likelihood_ratio":0.5,"note":"Illustrative contrary evidence; ratio assumed"}
+  ],
+  "weights":{"benefit":40,"affordability":25,"feasibility":20,"risk_control":15},
+  "options":{
+    "Phased pilot":{"benefit":85,"affordability":80,"feasibility":90,"risk_control":90},
+    "Full rollout":{"benefit":100,"affordability":45,"feasibility":55,"risk_control":50},
+    "Manual process":{"benefit":40,"affordability":95,"feasibility":95,"risk_control":65}
+  }
+}
